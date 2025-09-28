@@ -1,0 +1,18 @@
+{
+  "forecast_horizon_weeks": 13,
+  "markets": [
+    "North",
+    "South",
+    "West",
+    "East",
+    "Central"
+  ],
+  "skus": [
+    "S001",
+    "S002",
+    "S003",
+    "S004",
+    "S005",
+    "S006"
+  ]
+}
